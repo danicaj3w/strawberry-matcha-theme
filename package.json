@@ -1,12 +1,13 @@
 {
   "name": "strawberry-matcha-theme",
-  "displayName": "strawberry-matcha-theme",
+  "displayName": "Strawberry Matcha Theme",
   "description": "A light theme with colors like strawberry matcha!",
   "publisher": "danicaj3w",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "engines": {
-    "vscode": "^1.106.0"
+    "vscode": "^1.92.0"
   },
+  "icon": "icon.png",
   "repository": {
     "type": "git",
     "url": "https://github.com/danicaj3w/strawberry-matcha-theme.git"
