@@ -3,7 +3,7 @@
   "displayName": "Strawberry Matcha Theme",
   "description": "A light theme with colors like strawberry matcha!",
   "publisher": "danicaj3w",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "engines": {
     "vscode": "^1.92.0"
   },
@@ -15,7 +15,13 @@
   "keywords": [
     "light theme",
     "strawberry",
-    "matcha"
+    "matcha",
+    "latte",
+    "cream",
+    "cute",
+    "pink",
+    "girl",
+    "aesthetic"
   ],
   "categories": [
     "Themes"
@@ -23,9 +29,14 @@
   "contributes": {
     "themes": [
       {
-        "label": "Strawberry Matcha Theme",
+        "label": "Strawberry Matcha",
         "uiTheme": "vs",
         "path": "./themes/Strawberry Matcha Theme-color-theme.json"
+      },
+      {
+        "label": "Strawberry Latte",
+        "uiTheme": "vs",
+        "path": "./themes/Strawberry Matcha Theme-color-theme-latte.json"
       }
     ]
   }
